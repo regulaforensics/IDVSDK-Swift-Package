@@ -7,7 +7,7 @@ let binaryTargetName = "IDVSDKNightly"
 let package = Package(
     name: packageName,
     platforms: [
-        .iOS(.v15)
+        .iOS("16.0")
     ],
     products: [
         .library(
@@ -19,14 +19,14 @@ let package = Package(
         .package(
             name: "IDVModule",
             url: "https://github.com/regulaforensics/IDVModule-Swift-Package.git",
-            from: "4.0.2158-nightly"
+            from: "4.0.2160-nightly"
         ),
     ],
     targets: [
         .binaryTarget(
             name: binaryTargetName,
-            url: "https://pods.regulaforensics.com/Nightly/IDVSDKNightly/4.0.2209/IDVSDKNightly-4.0.2209.zip",
-            checksum: "d1677efbdc782a93b5e410083b2c60aa9acb084fcd26b1286555e9f05edcac1f"
+            url: "https://pods.regulaforensics.com/Nightly/IDVSDKNightly/4.0.2211/IDVSDKNightly-4.0.2211.zip",
+            checksum: "0b6ff708fe666129c50281154eb0650b2086186e12b0f73560772a6e2da4ba37"
         ),
         .target(
             name: "\(packageName)Common",
