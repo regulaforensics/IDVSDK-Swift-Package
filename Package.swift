@@ -2,7 +2,7 @@
 import PackageDescription
 
 let packageName = "IDVSDK"
-let binaryTargetName = "IDVSDKNightly"
+let binaryTargetName = "IDVSDKStage"
 
 let package = Package(
     name: packageName,
@@ -19,14 +19,14 @@ let package = Package(
         .package(
             name: "IDVModule",
             url: "https://github.com/regulaforensics/IDVModule-Swift-Package.git",
-            from: "4.0.2223-nightly"
+            from: "4.0.2226-rc"
         ),
     ],
     targets: [
         .binaryTarget(
             name: binaryTargetName,
-            url: "https://pods.regulaforensics.com/Nightly/IDVSDKNightly/4.0.2268/IDVSDKNightly-4.0.2268.zip",
-            checksum: "890457b7ceab5b91eb57d20f1575efa0210a88b8882036dccbe99a07e4c09c01"
+            url: "https://pods.regulaforensics.com/Stage/IDVSDKStage/4.0.2271/IDVSDKStage-4.0.2271.zip",
+            checksum: "0ae0ff1135e7d6f60f753d5e4f59705d3e2b117f5f69cf2811cfc4036bd9b0b7"
         ),
         .target(
             name: "\(packageName)Common",
